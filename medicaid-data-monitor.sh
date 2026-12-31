@@ -3,6 +3,12 @@
 # Checks HHS/CMS data endpoints for updates since last check
 # Outputs JSON with changed datasets for downstream processing
 
+# Archive inspection must never initialize or advance the normal baseline.
+if [ "${1:-}" = "--archive-only" ]; then
+  shift
+  exec python3 "$(dirname "$0")/archive_history.py" "$@"
+fi
+
 BASELINE_FILE="$HOME/.openclaw/workspace/ops/medicaid-data-baselines.json"
 REPORT_FILE="/tmp/medicaid-data-check-$(date +%Y%m%d-%H%M%S).json"
 

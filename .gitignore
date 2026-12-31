@@ -1,1 +1,7 @@
 config/baselines.json
+
+# Optional archive environment and reports
+.venv/
+__pycache__/
+*.pyc
+archive-reports/
