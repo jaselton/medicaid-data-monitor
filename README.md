@@ -1,5 +1,11 @@
 # Medicaid Data Monitor
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="launch-still.webp">
+  <img src="launch.webp" width="100%" alt="Medicaid Data Monitor. Watch for source revisions.">
+</picture>
+
+
 Daily monitoring script for HHS/CMS Medicaid data source revisions. Detects when federal healthcare datasets are updated and alerts downstream systems.
 
 ## Data Sources Monitored
